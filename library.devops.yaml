@@ -1,0 +1,7 @@
+targets:
+  - name: npm
+    enabled: true
+    deploy:
+      params:
+        name: "@flownet/form-auto-complete"
+        version: 0.1.3

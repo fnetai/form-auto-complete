@@ -1,0 +1,11 @@
+name: form-auto-complete
+bundleName: FLOWNET_FORM_AUTO_COMPLETE
+form: true
+devops:
+  staging: devops/staging.yaml
+dependencies:
+  - path: dist/two
+    package: "@flownet/form-node-core"
+    version: ^0.1
+  - package: "@mui/material"
+    version: ^5
