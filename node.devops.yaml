@@ -4,7 +4,7 @@ targets:
     deploy:
       params:
         name: "@flownet/form-auto-complete"
-        version: 0.1.12
+        version: 0.1.13
   - name: gitlab
     deploy:
       params:
@@ -12,5 +12,5 @@ targets:
         branch: staging
     enabled: true
     build:
-      id: f0247ee4-4ec0-4331-94a7-1472e840ac2c
-      ts: 1692958390263
+      id: cfab2bc7-4496-42ac-83cd-b211be4a0d80
+      ts: 1693515829921
