@@ -1,19 +1,11 @@
 targets:
   - name: npm
     enabled: true
-    deploy:
-      params:
-        name: "@flownet/form-auto-complete"
-        version: 0.2.8
-    build:
-      id: 26KJfAJySvHcUlLKS2yQ0JLF
-      ts: 1696559614454
+    params:
+      name: "@flownet/form-auto-complete"
+      version: 0.2.8
   - name: gitlab
-    deploy:
-      params:
-        name: form-auto-complete
-        branch: staging
-    enabled: true
-    build:
-      id: 26KJfAJySvHcUlLKS2yQ0JLF
-      ts: 1696559624280
+    enabled: true  
+    params:
+      name: form-auto-complete
+      branch: staging
