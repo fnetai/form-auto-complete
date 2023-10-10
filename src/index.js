@@ -1,5 +1,3 @@
-"use strict";
-
 import React from 'react';
 import Layout from "@flownet/react-layout-asya";
 import TextField from '@mui/material/TextField';
@@ -9,7 +7,7 @@ export default (props) => {
 
     const form = props.form || {};
 
-    const [value, setValue] = React.useState(props.input?.value);
+    const [value, setValue] = React.useState(props.input?.value || null);
     const [options, setOptions] = React.useState(props.input?.options || []);
 
     const [inputValue, setInputValue] = React.useState(props.input?.input?.value || '');

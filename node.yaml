@@ -1,3 +1,4 @@
 name: form-auto-complete
 features:
   form: true
+  cli: false

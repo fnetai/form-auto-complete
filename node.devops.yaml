@@ -3,9 +3,9 @@ targets:
     enabled: true
     params:
       name: "@flownet/form-auto-complete"
-      version: 0.2.8
-  - name: gitlab
-    enabled: true  
+      version: 0.2.10
+  - name: gcs
+    enabled: true
     params:
-      name: form-auto-complete
-      branch: staging
+      name: "@flownet/form-auto-complete"
+      version: 0.2.10
