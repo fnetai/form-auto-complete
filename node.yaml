@@ -1,4 +1,3 @@
 name: form-auto-complete
-features:
-  form: true
-  cli: false
+npm::name: "@flownet/form-auto-complete"
+s::repo.url: https://gitlab.com/fnetai/form-auto-complete.git
