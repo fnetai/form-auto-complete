@@ -3,9 +3,9 @@ targets:
     enabled: true
     params:
       name: "@flownet/form-auto-complete"
-      version: 0.2.13
+      version: 0.2.14
   - name: fnet-package
     enabled: true
     params:
       name: "@flownet/form-auto-complete"
-      version: 0.2.13
+      version: 0.2.14
