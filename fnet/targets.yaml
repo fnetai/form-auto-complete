@@ -1,11 +1,6 @@
 npm-publisg:
   type: npm
   enabled: true
-  version: 0.2.15
+  version: 0.2.16
   params:
-    name: "@flownet/form-auto-complete"
-  # - name: fnet-package
-  #   enabled: true
-  #   params:
-  #     name: "@flownet/form-auto-complete"
-  #     version: 0.2.14
+    name: "@fnet/form-auto-complete"
