@@ -6,6 +6,6 @@ s::repo.url: https://gitlab.com/fnetai/form-auto-complete.git
 
 features:
   cli: false
-  s::app.extend: false
+  app: false
 
-  t::dev::s::app.extend: true  
+  t::dev::app: true
