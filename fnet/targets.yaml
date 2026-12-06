@@ -1,6 +1,6 @@
 npm-publisg:
   type: npm
   enabled: true
-  version: 0.2.19
+  version: 0.2.20
   params:
     name: "@fnet/form-auto-complete"
