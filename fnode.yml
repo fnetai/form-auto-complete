@@ -2,7 +2,7 @@ name: form-auto-complete
 
 ai::name: "@fnet/form-auto-complete"
 
-s::repo.url: https://gitlab.com/fnetai/form-auto-complete.git
+s::repo.url: https://github.com/fnetai/form-auto-complete.git
 
 features:
   cli: false
