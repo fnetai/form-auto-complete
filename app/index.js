@@ -2,30 +2,23 @@ import React from "react";
 
 import Form from '../src';
 
-export default function App() {
-    return (
-        <Form
-            title="Title is here"
-            // description="Description is here"
-            controls={[
-                { title: "Next" },
-                { title: "Back" },
-                { title: "..." },
-            ]}
-            input={{
-                options:[
-                    {id: 1, label: "Option 1"},
-                    {id: 2, label: "Option 2"},
-                    {id: 3, label: "Option 3"},
-                    {id: 4, label: "Option 4"},
-                    {id: 5, label: "Option 5"},
-                    {id: 6, label: "Option 6"},
-                    {id: 7, label: "Option 7"},
-                    {id: 8, label: "Option 8"},
-                    {id: 9, label: "Option 9"},
-                ]                
-            }}
+const countries = ["Austria", "Belgium", "Denmark", "Finland", "France", "Germany", "Greece", "Ireland", "Italy", "Netherlands", "Norway", "Poland", "Portugal", "Spain", "Sweden", "Switzerland", "Türkiye", "United Kingdom"];
 
-        />
-    );
+// A page to look at the list with: open it with ?show=<name>.
+const shows = {
+  country: { title: "Where do you live?", input: { options: countries, placeholder: "Type to search", required: true } },
+  year: { title: "In which year were you born?", input: { options: Array.from({ length: 80 }, (_, index) => String(2010 - index)), placeholder: "1984", limit: 6 } },
+  free: { title: "Which city?", description: "Pick one, or type your own.", input: { options: ["Amsterdam", "Ankara", "Berlin", "Istanbul", "Paris"], freeSolo: true } }
+};
+
+export default function App() {
+  const name = new URLSearchParams(window.location.search).get("show") || "country";
+  const [answer, setAnswer] = React.useState();
+  const [sent, setSent] = React.useState(false);
+
+  if (sent) {
+    return <Form key="sent" title="Thank you" description={`The answer was ${JSON.stringify(answer)}.`} input={{ options: [], disabled: true }} controls={[{ title: "Again", action: () => setSent(false) }]} />;
+  }
+
+  return <Form key={name} {...(shows[name] || shows.country)} actionAnswer={(value) => { setAnswer(value); setSent(true); }} />;
 }
