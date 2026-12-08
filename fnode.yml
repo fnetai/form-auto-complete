@@ -5,6 +5,7 @@ ai::name: "@fnet/form-auto-complete"
 s::repo.url: https://github.com/fnetai/form-auto-complete.git
 
 features:
+  s::runtime.type: bun
   cli: false
   app: false
 
